@@ -1,0 +1,8 @@
+[Unit]
+Description=Cazador de servidores de Hetzner (una pasada)
+
+[Service]
+Type=oneshot
+EnvironmentFile=%h/.config/cazador-hetzner.env
+ExecStart=/usr/bin/python3 -I %h/cazador-hetzner/cazador.py
+TimeoutStartSec=120
