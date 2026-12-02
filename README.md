@@ -1,5 +1,6 @@
 # VPS Hunter
-\nCazador de servidores agotados en Hetzner Cloud.
+
+Cazador de servidores agotados en Hetzner Cloud.
 
 ¿Los CX y los CAX salen «not available» en la consola de Hetzner? La consola solo revisa la disponibilidad cada unos 15 minutos. La API, en cambio, intenta crear el servidor en el momento. Este script lo intenta una vez por minuto en varias ubicaciones y se para en cuanto lo consigue. Nunca crea dos.
 
